@@ -178,17 +178,17 @@ a{color:inherit;text-decoration:none}
     </div>
     <div class="feat-card fade-up" style="animation-delay:.1s">
       <div class="feat-icon" style="background:rgba(52,199,89,0.1)">👔</div>
-      <h3>役職別の自動計算</h3>
+      <h3>役職別の自動計算 <span class="pro-badge">PRO</span></h3>
       <p>社長・部長・一般社員など役職プリセットから人数を選ぶだけ。平均時給の計算は不要。カスタム役職も追加可能。</p>
     </div>
     <div class="feat-card fade-up" style="animation-delay:.2s">
       <div class="feat-icon" style="background:rgba(255,45,85,0.1)">🔻</div>
-      <h3>予算モード</h3>
+      <h3>予算モード <span class="pro-badge">PRO</span></h3>
       <p>「この会議は30分以内」と予算を設定。残り予算がリアルタイムで減少し、ゼロになるとアラート。会議の引き締め効果大。</p>
     </div>
     <div class="feat-card fade-up">
       <div class="feat-icon" style="background:rgba(88,86,214,0.1)">📋</div>
-      <h3>議題トラッカー</h3>
+      <h3>議題トラッカー <span class="pro-badge">PRO</span></h3>
       <p>事前に議題を設定し、会議中にワンタップで完了マーク。議題ごとの所要時間とコストを自動記録。</p>
     </div>
     <div class="feat-card fade-up" style="animation-delay:.1s">
@@ -242,15 +242,18 @@ a{color:inherit;text-decoration:none}
       <div class="price-amount">¥0<span></span></div>
       <div class="price-desc">個人利用に最適</div>
       <ul class="price-features">
-        <li>加算モード＆予算モード</li>
-        <li>役職別コスト計算</li>
-        <li>議題トラッカー</li>
-        <li>テンプレート 3件まで</li>
+        <li>コスト計算（加算モード）</li>
+        <li>シンプル入力</li>
+        <li>会議履歴 直近3件</li>
+        <li>テンプレート 1件</li>
+        <li class="disabled">役職別入力</li>
+        <li class="disabled">予算モード</li>
+        <li class="disabled">議題トラッカー</li>
+        <li class="disabled">全画面プレゼンモード</li>
         <li class="disabled">CSVエクスポート</li>
         <li class="disabled">月次ダッシュボード</li>
-        <li class="disabled">Slack / Teams 連携</li>
       </ul>
-      <button class="price-btn secondary">無料で始める</button>
+      <a href="https://app.meetingcost.dev" class="price-btn secondary" style="display:block;text-align:center">無料で始める</a>
     </div>
     <div class="price-card featured">
       <div class="price-name">Pro</div>
@@ -258,14 +261,17 @@ a{color:inherit;text-decoration:none}
       <div class="price-desc">チームの時間を守る本格ツール</div>
       <ul class="price-features">
         <li>Free の全機能</li>
-        <li>CSVエクスポート無制限</li>
+        <li>シンプル＋役職別入力</li>
+        <li>予算モード</li>
+        <li>議題トラッカー</li>
+        <li>全画面プレゼンモード</li>
+        <li>会議履歴 無制限</li>
         <li>テンプレート無制限</li>
+        <li>CSVエクスポート</li>
         <li>月次ダッシュボード</li>
-        <li>会議効率スコア</li>
-        <li>Slack / Teams 連携</li>
         <li>優先サポート</li>
       </ul>
-      <button class="price-btn primary">Proを始める →</button>
+      <a href="https://app.meetingcost.dev" class="price-btn primary" style="display:block;text-align:center">7日間無料で試す →</a>
     </div>
   </div>
 </section>
@@ -283,7 +289,7 @@ a{color:inherit;text-decoration:none}
   </div>
   <div class="faq-item" onclick="this.classList.toggle('open')">
     <div class="faq-q">データはどこに保存されますか？<span class="faq-arrow">▼</span></div>
-    <div class="faq-a">会議データはお使いのブラウザにローカル保存されます。Pro版ではクラウド同期に対応予定です。</div>
+    <div class="faq-a">会議データはクラウド（Supabase）上に安全に保存されます。アカウントにログインすれば、スマホ・PC・タブレットどの端末からでも同じデータにアクセスできます。</div>
   </div>
   <div class="faq-item" onclick="this.classList.toggle('open')">
     <div class="faq-q">解約はいつでもできますか？<span class="faq-arrow">▼</span></div>
